@@ -1,0 +1,1843 @@
+{
+  "title": "مكتبة ألعاب PlayStation 4",
+  "generated_at": "2026-12-21T17:08:00+03:00",
+  "platform": "PS4",
+  "games": [
+    {
+      "title": "A Plague Tale: Innocence",
+      "title_id": "CUSA10812",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "A Plague Tale p Arabic XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/5255a2495eef2fe3.png"
+    },
+    {
+      "title": "A Way Out",
+      "title_id": "CUSA08004",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "A Way Out 01 5 05 OPOISSO893",
+        "A Way Out 01 5 05 OPOISSO893 XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/27a2b131d6a68b18.png"
+    },
+    {
+      "title": "ACE COMBAT™ 7: SKIES UNKNOWN",
+      "title_id": "CUSA07202",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/18e7361f670d7981.png"
+    },
+    {
+      "title": "Achilles: Legends Untold",
+      "title_id": "CUSA43394",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Achilles Legends Untold 00 5 05 6 72 7 xx 9 00 11 00 OPOISSO893"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/d61a69ff8de61f33.png"
+    },
+    {
+      "title": "Assassin's Creed Mirage",
+      "title_id": "CUSA33151",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Assassin's Creed Mirage 111",
+        "Assassin's Creed Mirage 1 02 6 72 9 00 ARABIC SUBTITLE XboxOffice XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/6d10befa79b25ae0.jpg"
+    },
+    {
+      "title": "Assassin's Creed Valhalla",
+      "title_id": "CUSA18522",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 3,
+      "dlc_items": [
+        "Assassins Creed Valhalla Ultimate Edition DAWN OF RAGNAROK",
+        "Assassins Creed Valhalla Ultimate Edition THE SIEGE OF PARIS",
+        "Assassins Creed Valhalla Ultimate Edition Wrath of the Druids"
+      ],
+      "update_items": [
+        "Assassins Creed Valhalla Ultimate Edition 20 Optional"
+      ],
+      "edition_label": "نسخة مجمّعة مع الإضافات",
+      "cover": "covers/ea687d07d4f36790.jpg"
+    },
+    {
+      "title": "Attack Coin & Madhouse Mode Unlock",
+      "title_id": "CUSA03962",
+      "game_count": 0,
+      "update_count": 0,
+      "dlc_count": 10,
+      "dlc_items": [
+        "RESIDENT EVIL 7 BIOHAZARD ATTACK COIN AND MADHOUSE MODE FXD 1",
+        "RESIDENT EVIL 7 BIOHAZARD ATTACK COIN AND MADHOUSE MODE FXD 2",
+        "RESIDENT EVIL 7 BIOHAZARD ATTACK COIN AND MADHOUSE MODE FXD 3",
+        "RESIDENT EVIL 7 BIOHAZARD ATTACK COIN AND MADHOUSE MODE FXD 4",
+        "RESIDENT EVIL 7 BIOHAZARD ATTACK COIN AND MADHOUSE MODE FXD 5",
+        "RESIDENT EVIL 7 BIOHAZARD ATTACK COIN AND MADHOUSE MODE FXD 6",
+        "RESIDENT EVIL 7 BIOHAZARD ATTACK COIN AND MADHOUSE MODE FXD 7",
+        "RESIDENT EVIL 7 BIOHAZARD ATTACK COIN AND MADHOUSE MODE FXD 8",
+        "RESIDENT EVIL 7 BIOHAZARD ATTACK COIN AND MADHOUSE MODE FXD 9",
+        "RESIDENT EVIL 7 BIOHAZARD ATTACK COIN AND MADHOUSE MODE FXD 10"
+      ],
+      "update_items": [],
+      "edition_label": "إضافات مرتبطة — اللعبة الأساسية غير مفهرسة",
+      "cover": "covers/bfe4c6c4dcc1941a.png"
+    },
+    {
+      "title": "BATMAN™: ARKHAM KNIGHT",
+      "title_id": "CUSA00133",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "BATMAN ARKHAM KNHT 2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/416a4ddced7d8869.png"
+    },
+    {
+      "title": "Battlefield™ 1",
+      "title_id": "CUSA02387",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/52174e6142f4277b.png"
+    },
+    {
+      "title": "Battlefield™ V",
+      "title_id": "CUSA08670",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/891cc8382f1c4275.png"
+    },
+    {
+      "title": "Biped2",
+      "title_id": "CUSA48847",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/1f676176bd50b734.png"
+    },
+    {
+      "title": "Bloodborne™",
+      "title_id": "CUSA03173",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Bloodborne XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/1353187d90ae008a.png"
+    },
+    {
+      "title": "Brawlhalla",
+      "title_id": "CUSA05330",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 13,
+      "dlc_items": [
+        "BRAWLHALLA1 12",
+        "BRAWLHALLA1 13",
+        "BRAWLHALLA1 1",
+        "BRAWLHALLA1 2",
+        "BRAWLHALLA1 3",
+        "BRAWLHALLA1 4",
+        "BRAWLHALLA1 5",
+        "BRAWLHALLA1 6",
+        "BRAWLHALLA1 7",
+        "BRAWLHALLA1 8",
+        "BRAWLHALLA1 9",
+        "BRAWLHALLA1 10",
+        "BRAWLHALLA1 11"
+      ],
+      "update_items": [],
+      "edition_label": "نسخة مجمّعة مع الإضافات",
+      "cover": "covers/747bc9d4c4dddc0b.png"
+    },
+    {
+      "title": "Brothers : a Tale of Two Sons",
+      "title_id": "CUSA02305",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "brothers a tale of two sons Arabic MohammePS4 4GAMER PSPKG com"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/9b2f21c38f23d3fc.png"
+    },
+    {
+      "title": "Bully",
+      "title_id": "CUSA03507",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/5de8f89f0dc3bec4.png"
+    },
+    {
+      "title": "Bus Simulator 21",
+      "title_id": "CUSA15259",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/12f2978e53323aa0.png"
+    },
+    {
+      "title": "Call of Duty®: Black Ops",
+      "title_id": "CUSA57547",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 1,
+      "dlc_items": [
+        "Black ops 1 Season pass PSPKG com"
+      ],
+      "update_items": [],
+      "edition_label": "نسخة مجمّعة مع الإضافات",
+      "cover": "covers/717028228f148e8d.png"
+    },
+    {
+      "title": "Call of Duty®: Black Ops II",
+      "title_id": "CUSA57548",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 2,
+      "dlc_items": [
+        "Black ops 2 Season pass PSPKG com",
+        "Black ops 2 Season pass"
+      ],
+      "update_items": [],
+      "edition_label": "نسخة مجمّعة مع الإضافات",
+      "cover": "covers/5f4928ade3fdb374.png"
+    },
+    {
+      "title": "Call of Duty®: Black Ops III",
+      "title_id": "CUSA02624",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 7,
+      "dlc_items": [
+        "BLACKOPS3 3",
+        "BLACKOPS3 4",
+        "BLACKOPS3 5",
+        "BLACKOPS3 6",
+        "BLACKOPS3 7",
+        "BLACKOPS3 8",
+        "BLACKOPS3 9"
+      ],
+      "update_items": [
+        "BLACKOPS3 2"
+      ],
+      "edition_label": "نسخة مجمّعة مع الإضافات",
+      "cover": "covers/1af3616a709d2cc1.png"
+    },
+    {
+      "title": "Call of Duty®: Modern Warfare® By Haider Kiara",
+      "title_id": "CUSA15278",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/24052eb39d55a2e9.png"
+    },
+    {
+      "title": "Call of Duty®: WWII",
+      "title_id": "CUSA08631",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Call of Duty WW2 2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/5779d873ca07dc49.png"
+    },
+    {
+      "title": "Call of Duty® Black Ops 6 By Haider Kiara",
+      "title_id": "CUSA34029",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/99873cabe07252d5.png"
+    },
+    {
+      "title": "CAPTAIN TSUBASA: RISE OF NEW CHAMPIONS",
+      "title_id": "CUSA14896",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "CAPTAIN TSUBASA RISE OF NEW CHAMPIONS"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/51ea2406a4a9f021.png"
+    },
+    {
+      "title": "Contra: Operation Galuga",
+      "title_id": "CUSA42378",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/c2c1796ccf2c7153.png"
+    },
+    {
+      "title": "Crash Bandicoot™ 4: It's About Time",
+      "title_id": "CUSA23470",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 1,
+      "dlc_items": [
+        "Crash Bandicoot 4"
+      ],
+      "update_items": [
+        "Crash Bandicoot 4Update 1 04 7 50+",
+        "Crash Bandicoot 4Update 1 04 5 05 6 72 7 02"
+      ],
+      "edition_label": "نسخة مجمّعة مع الإضافات",
+      "cover": "covers/b193a057f5a5bb68.png"
+    },
+    {
+      "title": "Crash Bandicoot N. Sane Trilogy",
+      "title_id": "CUSA07399",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "CRASH N SANETRLOGY A0107"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/aca9911511f03c5a.png"
+    },
+    {
+      "title": "Crash™ Team Racing Nitro-Fueled",
+      "title_id": "CUSA14876",
+      "game_count": 2,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/0d51ce70f1ca3199.png"
+    },
+    {
+      "title": "DARK SOULS™ II: Scholar of the First Sin",
+      "title_id": "CUSA01589",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/08644f6c82bb97ae.png"
+    },
+    {
+      "title": "DARK SOULS™ III: The Fire Fades™ Edition",
+      "title_id": "CUSA07439",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "DARK SOULS 3 2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/bee7e5023b2cc28a.png"
+    },
+    {
+      "title": "Darksiders Warmastered Edition",
+      "title_id": "CUSA05275",
+      "game_count": 0,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "DARKSIDERSD1"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/a976c0bf8eccc59f.png"
+    },
+    {
+      "title": "DAYS GONE",
+      "title_id": "CUSA15027",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "DaysGone 2 XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/7f3d095222fdb094.png"
+    },
+    {
+      "title": "Detroit: Become Human™",
+      "title_id": "CUSA09417",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "DETROITAR 2 XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/f7647f61f51f88d8.png"
+    },
+    {
+      "title": "Devil May Cry 4 Special Edition",
+      "title_id": "CUSA01708",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/b1a71e70696020a3.png"
+    },
+    {
+      "title": "Devil May Cry 5",
+      "title_id": "CUSA08216",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/78cea7306743d24c.png"
+    },
+    {
+      "title": "Devil May Cry 5",
+      "title_id": "CUSA08161",
+      "game_count": 0,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Devil May Cry 5 2",
+        "Devil May Cry 5 3 XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/e1d4fd7e2ee9841c.png"
+    },
+    {
+      "title": "Disney Epic Mickey: Rebrushed",
+      "title_id": "CUSA42649",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Disney Epic Mickey Rebrushed marmwml313 4gamer PSPKG com XboxOffice",
+        "Disney Epic Mickey Rebrushed marmwml313 4gamer PSPKG com XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/74048d9069b1de45.png"
+    },
+    {
+      "title": "EA SPORTS FC 27 v1.03",
+      "title_id": "CUSA57220",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 1,
+      "dlc_items": [
+        "EA SPORTS FC 27 Unlock PSPKG com"
+      ],
+      "update_items": [],
+      "edition_label": "نسخة مجمّعة مع الإضافات",
+      "cover": "covers/807b34a2f5e54bd9.png"
+    },
+    {
+      "title": "eFootball PES 2021 SEASON UPDATE",
+      "title_id": "CUSA18740",
+      "game_count": 2,
+      "update_count": 3,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "eFootball PES 2021 SEASON 03 UNLiMiTED",
+        "eFootball PES 2027 Monster Datapack 7 05",
+        "eFootball PES 2027 Monster Datapack 7 05 XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/2969c26ecdf8e2db.png"
+    },
+    {
+      "title": "eFootball ウイニングイレブン 2021 SEASON UPDATE",
+      "title_id": "CUSA18648",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "eFootball PES 21 Bitbox Season Summer 2027 World Cup Edition"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/0feaf3fe1d4fd7f2.png"
+    },
+    {
+      "title": "ELDEN RING™",
+      "title_id": "CUSA18723",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Elden Ring UPDATE1 22 4GAMER PSPKG com"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/3bc7d2053f7ff80f.png"
+    },
+    {
+      "title": "Gang Beasts",
+      "title_id": "CUSA04865",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Gang Beasts 18 8 50 OPOISSO893",
+        "Gang Beasts 18 5 05 6 72 7 xx 8 0x OPOISSO893"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/a8b3780952aded6d.png"
+    },
+    {
+      "title": "Ghost of Tsushima",
+      "title_id": "CUSA13323",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 1,
+      "dlc_items": [
+        "Ghost of Tsushima"
+      ],
+      "update_items": [],
+      "edition_label": "نسخة مجمّعة مع الإضافات",
+      "cover": "covers/8947459a681220b1.png"
+    },
+    {
+      "title": "God of War",
+      "title_id": "CUSA07410",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "God of war Arabic by 4GAMER PSPKG COM XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/7fcf90070d1733e6.png"
+    },
+    {
+      "title": "God of War® III Remastered",
+      "title_id": "CUSA01623",
+      "game_count": 2,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "God of War 3 2",
+        "God of War 3 2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/d0b74c0f5b97057c.png"
+    },
+    {
+      "title": "God of War Ragnarök",
+      "title_id": "CUSA34390",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "GOD OF WAR RAGNROK 2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/e5784d900390f30e.png"
+    },
+    {
+      "title": "Gran Turismo 7 ★ By Yasir Aliraqi ★ 07890195095 ★",
+      "title_id": "CUSA24767",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/6a27134fc1c6c359.png"
+    },
+    {
+      "title": "Grand Theft Auto V",
+      "title_id": "CUSA00411",
+      "game_count": 2,
+      "update_count": 1,
+      "dlc_count": 1,
+      "dlc_items": [
+        "Grand Theft Auto V"
+      ],
+      "update_items": [
+        "Grand Theft Auto V 49 5 05 OPOISSO893"
+      ],
+      "edition_label": "نسخة مجمّعة مع الإضافات",
+      "cover": "covers/2d20cd4d82759195.png"
+    },
+    {
+      "title": "Grand Theft Auto: San Andreas – The Definitive Edition",
+      "title_id": "CUSA26619",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Grand Theft Auto San Andreas The Definitive Edition 04 5 05 6 72 7 xx 8 0x OPOISSO893"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/1a962935b05e3b5e.png"
+    },
+    {
+      "title": "GreedFall",
+      "title_id": "CUSA14208",
+      "game_count": 0,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "GREED FALL up"
+      ],
+      "edition_label": "اللعبة الأساسية"
+    },
+    {
+      "title": "HITMAN 3",
+      "title_id": "CUSA18201",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 21,
+      "dlc_items": [
+        "HITMAN 3 10",
+        "HITMAN 3 11",
+        "HITMAN 3 12",
+        "HITMAN 3 13",
+        "HITMAN 3 14",
+        "HITMAN 3 15",
+        "HITMAN 3 16",
+        "HITMAN 3 17",
+        "HITMAN 3 18",
+        "HITMAN 3 19",
+        "HITMAN 3 20",
+        "HITMAN 3 21",
+        "HITMAN 3 1",
+        "HITMAN 3 2",
+        "HITMAN 3 3",
+        "HITMAN 3 4",
+        "HITMAN 3 5",
+        "HITMAN 3 6",
+        "HITMAN 3 7",
+        "HITMAN 3 8",
+        "HITMAN 3 9"
+      ],
+      "update_items": [
+        "HITMAN 3 up"
+      ],
+      "edition_label": "نسخة مجمّعة مع الإضافات",
+      "cover": "covers/6536683ea60f5245.png"
+    },
+    {
+      "title": "Hitman: Blood Money HD",
+      "title_id": "CUSA13612",
+      "game_count": 0,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Hitman Blood Money HD 02"
+      ],
+      "edition_label": "اللعبة الأساسية"
+    },
+    {
+      "title": "Hogwarts Legacy",
+      "title_id": "CUSA12771",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "HOGWARTSLEGACY01 GAMEup 2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/924ce820c480cacb.png"
+    },
+    {
+      "title": "Hollow Knight",
+      "title_id": "CUSA13285",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "HOLLOW KNIGHT 2",
+        "HOLLOW KNIGHT 2 XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/db4b44f18acb1749.png"
+    },
+    {
+      "title": "Hollow Knight: Silksong",
+      "title_id": "CUSA39420",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Hollow Knight SilkSong Shei 4GAMER 11 00+ PSPKG com",
+        "Hollow Knight SilkSong Shei 4GAMER 11 00+ PSPKG com XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/51e2019ea5025cbc.png"
+    },
+    {
+      "title": "Hunting Simulator 2",
+      "title_id": "CUSA18646",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Hunting Simulator 2 06 1"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/68c7ce1a9a4500f8.png"
+    },
+    {
+      "title": "INSIDE",
+      "title_id": "CUSA02754",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "INSIDE 2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/98e7895913e02f5b.png"
+    },
+    {
+      "title": "It Takes Two",
+      "title_id": "CUSA16742",
+      "game_count": 1,
+      "update_count": 3,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "It Takes Two SAVE",
+        "It Takes Two +",
+        "It Takes Two + XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/ed91c53b8389f137.png"
+    },
+    {
+      "title": "Jumanji Wild Adventures",
+      "title_id": "CUSA32104",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "JUMANJI 2 2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/d015b8539a083808.png"
+    },
+    {
+      "title": "KNACK™ 2",
+      "title_id": "CUSA07670",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "KNACK 2up"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/7cc0e02bda4ddb18.png"
+    },
+    {
+      "title": "LEGO® 2K Drive",
+      "title_id": "CUSA34255",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 7,
+      "dlc_items": [
+        "LEGO 2K Drive 3",
+        "LEGO 2K Drive 4",
+        "LEGO 2K Drive 5",
+        "LEGO 2K Drive 6",
+        "LEGO 2K Drive 7",
+        "LEGO 2K Drive 8",
+        "LEGO 2K Drive 9"
+      ],
+      "update_items": [
+        "LEGO 2K Drive 2",
+        "LEGO 2K Drive 2 XboxOffice"
+      ],
+      "edition_label": "نسخة مجمّعة مع الإضافات",
+      "cover": "covers/d376f360fc956d42.png"
+    },
+    {
+      "title": "LEGO® MARVEL's Avengers",
+      "title_id": "CUSA02122",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "LEGO Marvel's Avengers Deluxe Edition UPD 06"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/4e68a8824400a623.png"
+    },
+    {
+      "title": "Lies of P",
+      "title_id": "CUSA36848",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 2,
+      "dlc_items": [
+        "Lies of P 3",
+        "Lies of P 4"
+      ],
+      "update_items": [
+        "Lies of P 2"
+      ],
+      "edition_label": "نسخة مجمّعة مع الإضافات",
+      "cover": "covers/0beb98ba14342558.png"
+    },
+    {
+      "title": "LIMBO",
+      "title_id": "CUSA01369",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Limbo 01 PRELUDE"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/d16fa8040596b034.png"
+    },
+    {
+      "title": "Little Nightmares III",
+      "title_id": "CUSA42879",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 5,
+      "dlc_items": [
+        "Little Nightmares III 3",
+        "Little Nightmares III 4",
+        "Little Nightmares III 5",
+        "Little Nightmares III 6",
+        "Little Nightmares III 7"
+      ],
+      "update_items": [
+        "Little Nightmares III 2"
+      ],
+      "edition_label": "نسخة مجمّعة مع الإضافات",
+      "cover": "covers/4645603af8c11191.png"
+    },
+    {
+      "title": "LittleBigPlanet™3 (EU)",
+      "title_id": "CUSA00063",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/66e7e7b111faf28c.png"
+    },
+    {
+      "title": "Mad Max",
+      "title_id": "CUSA00054",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/5ae7b08782e80652.png"
+    },
+    {
+      "title": "Mafia III",
+      "title_id": "CUSA03617",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Mafia III2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/d1937dc24e03b339.png"
+    },
+    {
+      "title": "Mario Mania",
+      "title_id": "CUSA99999",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/d999d0cd7ad60a5e.png"
+    },
+    {
+      "title": "Marvel's Spider-Man",
+      "title_id": "CUSA11995",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Marvels Spider Man 1 2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/a7ed396007b93ee0.png"
+    },
+    {
+      "title": "Marvel's Spider-Man: Miles Morales",
+      "title_id": "CUSA20177",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Marvels Spider Man Miles Morales"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/11cf8e8e941529c2.png"
+    },
+    {
+      "title": "Micro Machines World Series",
+      "title_id": "CUSA07480",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "MICROMACHINES000 A0105"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/f80b3c260a26a7c9.png"
+    },
+    {
+      "title": "Middle-earth™: Shadow of War™",
+      "title_id": "CUSA04402",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "marth shadow of war up"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/bd4e9a33f59ba295.png"
+    },
+    {
+      "title": "Minecraft: PlayStation®4 Edition",
+      "title_id": "CUSA00265",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Minecraft 27 5 05 6 72 7 02 7 55 9 00 11 00 4GAMER PSPKG com",
+        "Minecraft 27 5 05 6 72 7 02 7 55 9 00 11 00 4GAMER PSPKG com XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/94bf9e56253c02e0.png"
+    },
+    {
+      "title": "Minecraft: Legends",
+      "title_id": "CUSA20193",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Minecraft Legends 13 5 05 6 72 7 xx 9 00 OPOISSO893",
+        "Minecraft Legends 13 10 00+ OPOISSO893"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/1699cf5aa2c35c02.png"
+    },
+    {
+      "title": "Modern Warfare II by Mustafa_98",
+      "title_id": "CUSA23827",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/95dbb8ddc5ed459a.png"
+    },
+    {
+      "title": "Mortal Kombat 11",
+      "title_id": "CUSA11379",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Mortal Kombat 11 1 30 5 056 727 02"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/8837fd2194fc561a.png"
+    },
+    {
+      "title": "MW III by Mustafa_98",
+      "title_id": "CUSA34030",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/f6332029adeffca7.png"
+    },
+    {
+      "title": "NARUTO SHIPPUDEN™: Ultimate Ninja® STORM 4",
+      "title_id": "CUSA02412",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/c4aa4ada42f7c2dd.png"
+    },
+    {
+      "title": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4 ROAD TO BORUTO",
+      "title_id": "CUSA06210",
+      "game_count": 0,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Naruto Shippuden Ultimate Ninja Storm 4 Road to Boruto 2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/baad98b47646e77a.png"
+    },
+    {
+      "title": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
+      "title_id": "CUSA32836",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 6,
+      "dlc_items": [
+        "NARUTO X BORUTO Ultimate Ninja STORM 6",
+        "NARUTO X BORUTO Ultimate Ninja STORM 7",
+        "NARUTO X BORUTO Ultimate Ninja STORM 8",
+        "NARUTO X BORUTO Ultimate Ninja STORM 3",
+        "NARUTO X BORUTO Ultimate Ninja STORM 4",
+        "NARUTO X BORUTO Ultimate Ninja STORM 5"
+      ],
+      "update_items": [
+        "NARUTO X BORUTO Ultimate Ninja STORM 2"
+      ],
+      "edition_label": "نسخة مجمّعة مع الإضافات",
+      "cover": "covers/76ba3a75563e8ab1.png"
+    },
+    {
+      "title": "Need for Speed™ Heat",
+      "title_id": "CUSA15090",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "NeedForSpeedheat 2 XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/70b2a8920f39c035.png"
+    },
+    {
+      "title": "Neighbours back From Hell",
+      "title_id": "CUSA18967",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Neighbours Back From Hell 2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/a6630c627cdbcad7.png"
+    },
+    {
+      "title": "NINJA GAIDEN: Ragebound",
+      "title_id": "CUSA53132",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "NINJA GAIDEN Ragebound 02 6 72 7 xx 9 00 11 00 OPOISSO893"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/c74069723d5d2e2d.png"
+    },
+    {
+      "title": "OLYMPIC GAMES TOKYO 2020™",
+      "title_id": "CUSA15393",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "OLYMPIC GAMES TOKYO 2020 07 6 72 OPOISSO893"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/213a14d81dd213a6.png"
+    },
+    {
+      "title": "OnTheRoad",
+      "title_id": "CUSA20547",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "ON THE ROAD The Truck Simulator 16 9 00 OPOISSO893 2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/8536866ab2e5af3e.png"
+    },
+    {
+      "title": "Poppy Playtime Chapter 1",
+      "title_id": "CUSA46876",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/814933183c4de0b3.png"
+    },
+    {
+      "title": "Project CARS 3",
+      "title_id": "CUSA20100",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/05692667a0acb009.png"
+    },
+    {
+      "title": "[PROTOTYPE®2]",
+      "title_id": "CUSA01765",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/933b52dc7cc3df94.png"
+    },
+    {
+      "title": "[PROTOTYPE® BIOHAZARD BUNDLE]",
+      "title_id": "CUSA06545",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/a4d3737aca27fb1f.png"
+    },
+    {
+      "title": "Rayman® Legends",
+      "title_id": "CUSA00031",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Rayman Legends MULTI PRELUDE 2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/117e09537055875a.png"
+    },
+    {
+      "title": "Red Dead Redemption",
+      "title_id": "CUSA36843",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "REDEMPTION1 UP"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/48b83221f6f8427e.png"
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "title_id": "CUSA08519",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Red Dead Redemption 2 Arabic 2 XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/9eef2a5eef04aa57.png"
+    },
+    {
+      "title": "RESIDENT EVIL 2",
+      "title_id": "CUSA09171",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Resident Evil 2 V 1 04 ARBIC"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/aedea0d1875684ec.png"
+    },
+    {
+      "title": "RESIDENT EVIL 3",
+      "title_id": "CUSA14168",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "resident evil 3 remake Arabic with 1 03 5 05 6 72 7 02 XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/68b424f0b4257385.jpeg"
+    },
+    {
+      "title": "Resident Evil 4",
+      "title_id": "CUSA33388",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 1,
+      "dlc_items": [
+        "Resident Evil 4"
+      ],
+      "update_items": [
+        "Resident Evil 4 2"
+      ],
+      "edition_label": "نسخة مجمّعة مع الإضافات",
+      "cover": "covers/145914106ea50999.png"
+    },
+    {
+      "title": "RESIDENT EVIL 6",
+      "title_id": "CUSA03856",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "RESIDENT EVIL 6 PSPKG com XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/899e671263c402ad.png"
+    },
+    {
+      "title": "RESIDENT EVIL 7 biohazard Gold Edition",
+      "title_id": "CUSA09643",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "RESIDENT EVIL 7 BIOHAZARD ATTACK COIN AND MADHOUSE MODE FXD 12"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/a0c5a47bc84a17ca.png"
+    },
+    {
+      "title": "Resident Evil Village",
+      "title_id": "CUSA18008",
+      "game_count": 2,
+      "update_count": 1,
+      "dlc_count": 9,
+      "dlc_items": [
+        "Resident Evil Village 2",
+        "Resident Evil Village 3",
+        "Resident Evil Village 4",
+        "Resident Evil Village 1",
+        "Resident Evil Village DLC1 2",
+        "Resident Evil Village DLC1 4",
+        "Resident Evil Village DLC1 5",
+        "Resident Evil Village DLC1 6",
+        "Resident Evil Village DLC1 1"
+      ],
+      "update_items": [
+        "Resident Evil Village 2"
+      ],
+      "edition_label": "نسخة مجمّعة مع الإضافات",
+      "cover": "covers/3d6f0ae0923e19a8.png"
+    },
+    {
+      "title": "RESIDENT EVIL5",
+      "title_id": "CUSA04437",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/2ee64cc344bb2dd1.png"
+    },
+    {
+      "title": "Rocket League",
+      "title_id": "CUSA01433",
+      "game_count": 2,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "ROCKETLEAGUEEU01 A0100 2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/264a7f863b374c77.png"
+    },
+    {
+      "title": "Sekiro™: Shadows Die Twice",
+      "title_id": "CUSA13801",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "sekiro",
+        "sekiro XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/c9ddc07781e82c0f.png"
+    },
+    {
+      "title": "Shadow of the Tomb Raider",
+      "title_id": "CUSA12089",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Shadow of the Tomb Raider 2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/7c7cdfd3c891cfb5.png"
+    },
+    {
+      "title": "Sniper Elite 4",
+      "title_id": "CUSA04220",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Sniper Elite 4 Digital DE 19 7 50+"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/193636cf33b63c5c.png"
+    },
+    {
+      "title": "Sniper Elite V2 Remastered",
+      "title_id": "CUSA12351",
+      "game_count": 0,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Sniper Elite Remastered 06"
+      ],
+      "edition_label": "اللعبة الأساسية"
+    },
+    {
+      "title": "Sniper Ghost Warrior Contracts",
+      "title_id": "CUSA14619",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Sniper Ghost Warrior Contracts 08 7 02 OPOISSO893",
+        "Sniper Ghost Warrior Contracts 08 7 02 OPOISSO893 XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/93fd622f7c85b253.png"
+    },
+    {
+      "title": "Sniper Ghost Warrior Contracts 2",
+      "title_id": "CUSA20373",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Sniper Ghost Warrior Contracts 2 05bp AR 4GAMER PSPKG com XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/75a3c345d2347779.png"
+    },
+    {
+      "title": "SnowRunner",
+      "title_id": "CUSA17438",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "SnowRunner 5 05"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/fedb76bc39791ef4.jpg"
+    },
+    {
+      "title": "Sonic Racing: CrossWorlds",
+      "title_id": "CUSA35016",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Sonic Racing CrossWorlds 12 5 05 6 72 7 xx 9 00 11 00 OPOISSO893"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/98209ee643c84a6b.png"
+    },
+    {
+      "title": "SpongeBob SquarePants: Battle For Bikini Bottom - Rehydrated",
+      "title_id": "CUSA14898",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Spongeboob Squarepants Battle for Bikini Bottom Rehydrate A0103 1",
+        "Spongeboob Squarepants Battle for Bikini Bottom Rehydrate A0103"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/2ae7d5babf1c4ade.png"
+    },
+    {
+      "title": "Stray",
+      "title_id": "CUSA24899",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Stray Arabic 1 03 By 4GAMER zx dx2 PSPKG com"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/64ec5df5def31f2a.png"
+    },
+    {
+      "title": "Streets of Rage 4",
+      "title_id": "CUSA16221",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Streets of Rage 4 01"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/7ff49668672a1b67.png"
+    },
+    {
+      "title": "Taxi Chaos",
+      "title_id": "CUSA20527",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "TAXI CHAO 1"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/a67763463623d011.png"
+    },
+    {
+      "title": "Teenage Mutant Ninja Turtles: Mutants Unleashed",
+      "title_id": "CUSA44075",
+      "game_count": 0,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "TMNT Mutants Unleashed 01 6 72 7 xx 9 00 OPOISSO893",
+        "TMNT Mutants Unleashed 01 11 00 OPOISSO893"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/ae758c1560df0eb0.png"
+    },
+    {
+      "title": "Teenage Mutant Ninja Turtles: Splintered Fate",
+      "title_id": "CUSA50828",
+      "game_count": 2,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "TMNT Splintered Fate 08 5 05 6 72 7 xx 9 00 11 00 OPOISSO893",
+        "TMNT Splintered Fate 08 5 05 6 72 7 xx 9 00 11 00 OPOISSO893"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/c75286438e3b8fae.png"
+    },
+    {
+      "title": "TEKKEN™7",
+      "title_id": "CUSA06014",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/b2fe6fe87ee0b45f.png"
+    },
+    {
+      "title": "The Crew® 2",
+      "title_id": "CUSA09665",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "The Crew 2 Arabic 1 36 By Haider Kiara"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/436c5d3c9ba79b3a.png"
+    },
+    {
+      "title": "The Evil Within",
+      "title_id": "CUSA00375",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "The Evil Within Arabic1"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/634ccda22f5dbe90.png"
+    },
+    {
+      "title": "The Evil Within® 2",
+      "title_id": "CUSA06164",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "The Evil Within2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/664c9ba470617f7a.png"
+    },
+    {
+      "title": "The Forest",
+      "title_id": "CUSA12398",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "THE FOREST Sheikh 4GAMER",
+        "THE FOREST1 15"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/a969e8f4e85ad6b0.png"
+    },
+    {
+      "title": "The Last of Us™ Part II",
+      "title_id": "CUSA10249",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "The Last of Us Part II 1 07",
+        "THE Last Arabic +update1 7"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/842693f96a76d816.png"
+    },
+    {
+      "title": "The Last of Us™ Remastered",
+      "title_id": "CUSA00556",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "The Last of Us Remastered 11 + Arabic EU PSPKG com XboxOffice",
+        "The Last of Us Remastered 11 + Arabic EU PSPKG com"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/449bb6e6194db3a6.png"
+    },
+    {
+      "title": "The Witcher 3: Wild Hunt – Game of the Year Edition",
+      "title_id": "CUSA05574",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "1 The Witcher III Wild Hunt Game Of The Year Edition 50",
+        "2 Cheats The Witcher III Wild Hunt Game Of The Year Edition BY Ali MK 50"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/282f32d4243065f2.png"
+    },
+    {
+      "title": "Tintin Reporter - Cigars of the Pharaoh",
+      "title_id": "CUSA40904",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "TINTINCOPPS400EU A0100 CyB1K 2"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/066a344ce6287eb7.png"
+    },
+    {
+      "title": "Tom Clancy's Ghost Recon® Wildlands",
+      "title_id": "CUSA02821",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Ghost recon Wildlands 4gamer Mustafa PSPKG com"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/41ad571c002cffcd.png"
+    },
+    {
+      "title": "Tomb Raider: Definitive Edition",
+      "title_id": "CUSA00109",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/fc8de0366d0abb11.png"
+    },
+    {
+      "title": "TopSpin 2K25",
+      "title_id": "CUSA32748",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "TopSpin 2K25 13 5 05 6 72 7 xx 8 xx 9 00 OPOISSO893"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/fd0b57b6f2576dfb.png"
+    },
+    {
+      "title": "Truck Driver",
+      "title_id": "CUSA12209",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/d94956633cbe0a99.png"
+    },
+    {
+      "title": "Uncharted™ 4: A Thief’s End",
+      "title_id": "CUSA00918",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/8c1adae248946143.png"
+    },
+    {
+      "title": "Uncharted™: The Lost Legacy",
+      "title_id": "CUSA07875",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Uncharted The Lost Legacy 09 Arabic py 4GAMER PSPKG com"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/384e8692590cc712.png"
+    },
+    {
+      "title": "Uncharted: The Nathan Drake Collection™",
+      "title_id": "CUSA02320",
+      "game_count": 1,
+      "update_count": 2,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "uncharted the collection AR 2",
+        "uncharted the collection AR 3"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/920e444a77019fcf.png"
+    },
+    {
+      "title": "Unravel TWO",
+      "title_id": "CUSA10416",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Unravel Two 01 XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/c02b1e6cb7f43ed9.png"
+    },
+    {
+      "title": "WATCH_DOGS® 2",
+      "title_id": "CUSA06328",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/dc45b31fd668b709.png"
+    },
+    {
+      "title": "Watch Dogs®: Legion",
+      "title_id": "CUSA13115",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Watch Dogs Legion 1 02 ARABIC XboxOffice"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/2659a290ac489029.png"
+    },
+    {
+      "title": "WWE 2K25",
+      "title_id": "CUSA48576",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "WWE 2K25 05 5 05 6 72 7 xx 9 00 11 00 OPOISSO893"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/18e379b9626fc22d.png"
+    },
+    {
+      "title": "الطليـــــــــــعة",
+      "title_id": "CUSA24041",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/52ce57014eb9d9ba.png"
+    },
+    {
+      "title": "七龍珠Z 卡卡洛特",
+      "title_id": "CUSA14614",
+      "game_count": 1,
+      "update_count": 0,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/e6c7806fc9af32c7.png"
+    },
+    {
+      "title": "鬼滅の刃 ヒノカミ血風譚2",
+      "title_id": "CUSA44357",
+      "game_count": 1,
+      "update_count": 1,
+      "dlc_count": 0,
+      "dlc_items": [],
+      "update_items": [
+        "Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles 2 1"
+      ],
+      "edition_label": "اللعبة الأساسية",
+      "cover": "covers/cef81fc3ee9445a4.png"
+    }
+  ]
+}
